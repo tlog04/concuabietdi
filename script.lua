@@ -15,3 +15,4 @@ label.TextScaled = true
 label.Font = Enum.Font.SourceSansBold
 label.Text = "Map: " .. game.Name .. " | PlaceId: " .. game.PlaceId
 label.Parent = screenGui
+--tlog04
